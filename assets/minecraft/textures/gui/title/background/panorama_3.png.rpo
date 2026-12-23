@@ -1,5 +1,5 @@
 {
-    condition: "version('minecraft', '>=26.3') & version('minecraft', '<26.4')",
+    condition: "version('minecraft', '>=26.4') & version('minecraft', '<26.5')",
     fallback: [
         "assets/minecraft/rpo/panorama/mc_1_14/panorama_3.png",
         "assets/minecraft/rpo/panorama/mc_1_15/panorama_3.png",
@@ -15,6 +15,7 @@
         "assets/minecraft/rpo/panorama/mc_1_21_9_to_1_21_10/panorama_3.png",
         "assets/minecraft/rpo/panorama/mc_1_21_11/panorama_3.png",
         "assets/minecraft/rpo/panorama/mc_26_1_to_26_1_2/panorama_3.png",
-        "assets/minecraft/rpo/panorama/mc_26_2/panorama_3.png"
+        "assets/minecraft/rpo/panorama/mc_26_2/panorama_3.png",
+        "assets/minecraft/rpo/panorama/mc_26_3/panorama_3.png"
     ]
 }
